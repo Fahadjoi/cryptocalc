@@ -1,0 +1,83 @@
+title: Crypto exchange fees compared (December 2026) | What a $1,000 trade costs
+desc: Base-tier spot and futures fees on ten exchanges, checked against each exchange's own fee pages in December 2026, worked out in dollars for a $1,000 round trip, a year of monthly buys and a leveraged futures trade.
+path: /guides/exchange-fees-compared/
+kind: guide
+tool: /fee-calculator/
+h1: Crypto exchange fees compared: what a $1,000 trade really costs
+lede: Fee pages list rates as tiny percentages, which makes them hard to compare. Here are the base rates on ten exchanges turned into dollars, for the kinds of trade people actually make.
+date: 12 December 2026
+iso: 2026-12-12
+order: 29
+---
+<h2>How these numbers were collected</h2>
+<p>The rates below are the <strong>starting tier</strong> on each exchange: what a new account with no trading history and no discount token pays. They were checked on 12 December 2026 against each exchange's published fee schedule or fee help page. Where the exchange's own pages disagree with each other, the note says so and the higher figure is used, so the table never understates a cost.</p>
+<p>Every figure is a <strong>round trip</strong>: you buy, and later you sell the same amount. That is the cost that matters for a trade, because you pay the fee twice. Price changes between the buy and the sell are left out so the fee is the only thing being compared.</p>
+
+<h2>Spot: a $1,000 buy and sell</h2>
+<p>A market order fills at once and pays the taker rate. A limit order that waits in the book pays the maker rate. The round trip trades $2,000 in total.</p>
+<table>
+  <thead><tr><th>Exchange</th><th>Maker / taker</th><th>Market orders</th><th>Limit orders</th></tr></thead>
+  <tbody>
+    <tr><td>MEXC</td><td>0% / 0.05%</td><td><b>$1.00</b></td><td>$0.00</td></tr>
+    <tr><td>OKX</td><td>0.08% / 0.10%</td><td><b>$2.00</b></td><td>$1.60</td></tr>
+    <tr><td>Binance</td><td>0.10% / 0.10%</td><td><b>$2.00</b></td><td>$2.00</td></tr>
+    <tr><td>Bybit</td><td>0.10% / 0.10%</td><td><b>$2.00</b></td><td>$2.00</td></tr>
+    <tr><td>KuCoin</td><td>0.10% / 0.10%</td><td><b>$2.00</b></td><td>$2.00</td></tr>
+    <tr><td>Bitget</td><td>0.10% / 0.10%</td><td><b>$2.00</b></td><td>$2.00</td></tr>
+    <tr><td>Gate</td><td>0.10% / 0.10%</td><td><b>$2.00</b></td><td>$2.00</td></tr>
+    <tr><td>HTX</td><td>0.20% / 0.20%</td><td><b>$4.00</b></td><td>$4.00</td></tr>
+    <tr><td>Kraken Pro</td><td>0.40% / 0.80%</td><td><b>$16.00</b></td><td>$8.00</td></tr>
+    <tr><td>Coinbase Advanced (US)</td><td>0.50% / 0.90%</td><td><b>$18.00</b></td><td>$10.00</td></tr>
+  </tbody>
+</table>
+<p>Most of the big offshore exchanges land in the same place: $2 for a $1,000 round trip. The spread between cheapest and dearest is large, though. The same trade costs eighteen times more at Coinbase's US entry rate than at MEXC's taker rate.</p>
+<p>Two things narrow that gap quickly. Kraken Pro drops to 0.30% / 0.60% once you pass $2,500 of 30-day volume. Coinbase Advanced lists lower entry rates outside the US, and both exchanges lower them further as your volume grows. Paying fees in the exchange's own token takes 25% off at Binance (BNB), 20% at KuCoin (KCS) and 20% at Bitget (BGB).</p>
+
+<h2>A year of monthly buys</h2>
+<p>Someone buying $200 of bitcoin on the first of every month makes twelve buys, $2,400 in total, and does not sell. This is the cost of that habit for one year.</p>
+<table>
+  <thead><tr><th>Exchange</th><th>Market buys</th><th>Limit buys</th></tr></thead>
+  <tbody>
+    <tr><td>MEXC</td><td><b>$1.20</b></td><td>$0.00</td></tr>
+    <tr><td>OKX</td><td><b>$2.40</b></td><td>$1.92</td></tr>
+    <tr><td>Binance, Bybit, KuCoin, Bitget, Gate</td><td><b>$2.40</b></td><td>$2.40</td></tr>
+    <tr><td>HTX</td><td><b>$4.80</b></td><td>$4.80</td></tr>
+    <tr><td>Kraken Pro</td><td><b>$19.20</b></td><td>$9.60</td></tr>
+    <tr><td>Coinbase Advanced (US)</td><td><b>$21.60</b></td><td>$12.00</td></tr>
+  </tbody>
+</table>
+<p>For a regular buyer the trading fee is rarely the biggest cost. The one-tap "buy" button in most exchange apps charges a spread or a flat fee that is often 0.5% to 1.5%, which on $2,400 is $12 to $36, more than any line in the table. Using the exchange's trading screen with a limit order is the single biggest saving. The <a href="/dca-calculator/">DCA calculator</a> shows what the same plan would have returned over the past five years.</p>
+
+<h2>Futures: a 10× position</h2>
+<p>Futures rates look much lower, but they are charged on the whole position, not on your margin. Here a trader puts up <b>$500</b> at <b>10×</b>, opens a $5,000 position with a market order and closes it with another.</p>
+<table>
+  <thead><tr><th>Exchange</th><th>Maker / taker</th><th>Round trip</th><th>Share of the $500</th></tr></thead>
+  <tbody>
+    <tr><td>MEXC</td><td>0% / 0.04%</td><td><b>$4.00</b></td><td>0.8%</td></tr>
+    <tr><td>Binance, OKX, Gate, Kraken Pro</td><td>0.02% / 0.05%</td><td><b>$5.00</b></td><td>1.0%</td></tr>
+    <tr><td>Bybit</td><td>0.02% / 0.055%</td><td><b>$5.50</b></td><td>1.1%</td></tr>
+    <tr><td>KuCoin, Bitget, HTX</td><td>0.02% / 0.06%</td><td><b>$6.00</b></td><td>1.2%</td></tr>
+  </tbody>
+</table>
+<p>About 1% of your own money goes on fees before the price has moved at all, and it scales with leverage: at 20× the same round trip takes about 2%. Funding payments on perpetual futures come on top of this and can be larger than the trading fee over a few days. See <a href="/guides/funding-rates-explained/">funding rates explained</a>.</p>
+
+<h2>What the table cannot tell you</h2>
+<ul>
+  <li><strong>Where you live matters.</strong> Exchanges run separate entities for some countries, with different rates. Binance.US, for example, has its own schedule. MEXC notes its rates can differ by country.</li>
+  <li><strong>Promotions come and go.</strong> MEXC advertises 0% fees on all spot pairs, while its own standard schedule still lists a 0.05% spot taker rate and 0.04% on futures. Zero-fee campaigns on other exchanges usually cover a few pairs for a limited time.</li>
+  <li><strong>Slippage and spread</strong> can cost more than the fee on thin markets or large orders. See <a href="/guides/slippage-and-spread/">slippage and spread</a>.</li>
+  <li><strong>Withdrawal fees</strong> are fixed per withdrawal and depend on the coin and network, so they hit small accounts hardest.</li>
+  <li><strong>Your account rate wins.</strong> Every exchange shows the rate that applies to you on its fee page or in the order panel. Check it before a large trade.</li>
+</ul>
+
+<h2>Sources</h2>
+<p>Rates were read from each exchange's own fee schedule or fee help pages: <a href="https://www.binance.com/en/support/faq/detail/e85d6e703b874674840122196b89780a" rel="noopener">Binance</a>, <a href="https://www.okx.com/help/trading-fee-rules-faq" rel="noopener">OKX</a>, <a href="https://www.bybit.com/en/help-center/article/Trading-Fee-Structure" rel="noopener">Bybit</a>, <a href="https://www.kucoin.com/support/47497300093935" rel="noopener">KuCoin</a>, <a href="https://www.bitget.com/support/articles/12560603892733" rel="noopener">Bitget</a>, <a href="https://www.gate.com/en-au/fee" rel="noopener">Gate</a>, <a href="https://www.htx.com/support/900000089923" rel="noopener">HTX</a>, <a href="https://www.mexc.com/zero-fee" rel="noopener">MEXC</a>, <a href="https://www.kraken.com/pro/fees" rel="noopener">Kraken</a> and <a href="https://www.coinbase.com/advanced-vip" rel="noopener">Coinbase</a>. If any of these has changed, please <a href="/contact">let us know</a> and the table and the <a href="/fee-calculator/">fee calculator</a> will be updated together.</p>
+
+@faq
+Q: Which exchange has the lowest fees?
+A: At the starting tier, MEXC has the lowest listed spot and futures rates of the ten exchanges here. Most of the large exchanges charge the same 0.10% on spot, so for them other things such as the coins listed, withdrawal fees and availability in your country matter more.
+Q: Why is Coinbase so much more expensive?
+A: Coinbase Advanced's US entry tier starts at 0.50% maker and 0.90% taker and falls with trading volume. Its rates outside the US are lower. It is a US-regulated exchange, which some users value enough to pay more.
+Q: Do limit orders always save money?
+A: Only where the maker rate is lower than the taker rate. On Binance, Bybit, KuCoin, Bitget and Gate the base maker and taker rates are both 0.10%, so a limit order saves nothing at that tier. On MEXC, Kraken Pro and Coinbase the saving is large.
+@end

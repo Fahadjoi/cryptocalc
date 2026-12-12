@@ -1,4 +1,9 @@
 User-agent: *
 Allow: /
+# Internal paths, not pages: Cloudflare email protection and price-feed paths that crawlers pick up from the scripts
+Disallow: /cdn-cgi/
+Disallow: /klines
+Disallow: /market_chart
+Disallow: /coins/
 
 Sitemap: https://coinabacus.com/sitemap.xml

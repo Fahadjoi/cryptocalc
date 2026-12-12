@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Site updates and corrections | CoinAbacus</title>
+<meta name="description" content="A dated log of what has changed on CoinAbacus: new calculators and guides, fee data checks, corrections and fixes, and how the site is kept up to date.">
+<link rel="canonical" href="https://coinabacus.com/updates">
+<meta property="og:title" content="Site updates and corrections | CoinAbacus">
+<meta property="og:description" content="A dated log of what has changed on CoinAbacus: new calculators and guides, fee data checks, corrections and fixes, and how the site is kept up to date.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CoinAbacus">
+<meta property="og:url" content="https://coinabacus.com/updates">
+<meta property="og:image" content="https://coinabacus.com/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#FFE04A">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<script>(function(){try{var t=localStorage.getItem('cc_theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.dataset.theme=t}catch(e){}document.documentElement.classList.add('js');setTimeout(function(){if(!window.CC)document.documentElement.classList.remove('js')},3000)})()</script>
+<link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preconnect" href="https://api.coingecko.com" crossorigin>
+<link rel="stylesheet" href="/css/style.css?v=23">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-500GG6QE6W"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-500GG6QE6W');</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1958806552639352" crossorigin="anonymous"></script>
+</head>
+<body>
+<header class="nav"><div class="nav-in">
+<a class="logo" href="/" aria-label="CoinAbacus home"><svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><rect class='mk-bg' width='64' height='64' rx='15' fill='#15211C'/><path d='M44.5 21.5a16 16 0 1 0 0 21' stroke='#F1F3EE' stroke-width='6' stroke-linecap='round' fill='none'/><circle class='mk-bead' cx='46' cy='32' r='6' fill='#FFE04A'/></svg><span>CoinAbacus</span></a>
+<nav class="nav-links" id="navLinks" aria-label="Calculators"><a href="/profit-calculator/">Profit</a><a href="/position-size-calculator/">Position</a><a href="/liquidation-calculator/">Liquidation</a><a href="/average-cost-calculator/">Average</a><a href="/fee-calculator/">Fees</a><a href="/dca-calculator/">DCA</a><a href="/staking-calculator/">Staking</a><a href="/market-cap-calculator/" class="nav-x">Market cap</a><a href="/loss-recovery-calculator/" class="nav-x">Recovery</a><a href="/converter/">Converter</a><a href="/portfolio/">Portfolio</a><a href="/guides/">Guides</a></nav>
+<select class="ccy" id="ccySel" aria-label="Currency" disabled><option>USD</option></select>
+<button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="navLinks">Tools</button>
+<button class="theme-btn" id="themeBtn" type="button" aria-label="Switch between light and dark"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg></button>
+</div></header>
+<div class="ticker" id="ticker" aria-label="Live coin prices"></div>
+<main class="wrap">
+<header class="tool-head"><h1 class="rise">Updates and corrections</h1><p class="rise" style="--d:1">What has changed on the site, newest first, and how the numbers are kept current.</p></header>
+<div class="guide" style="margin-top:8px">
+<article class="prose rise" style="--d:2">
+  <h2>How the site is maintained</h2>
+  <ul>
+    <li><strong>Exchange fees</strong> in the <a href="/fee-calculator/">fee calculator</a> are checked against each exchange's own fee pages at least once a month. The date of the last check is shown above the table.</li>
+    <li><strong>Formulas</strong> are written out on every calculator page with an example you can check by hand. When a formula is a simplification, such as the liquidation estimate, the page says what it leaves out.</li>
+    <li><strong>Guides</strong> show the date they were published and the date of their last update. A guide is updated when a rate, rule or example in it goes out of date.</li>
+    <li><strong>Corrections.</strong> If you find a wrong result or an out-of-date figure, <a href="/contact">send a message</a> with the numbers you entered. Confirmed errors are fixed and listed here.</li>
+  </ul>
+
+  <h2>December 2026</h2>
+  <p><strong>12 December</strong></p>
+  <ul>
+    <li>Rechecked base-tier spot and futures fees on all ten exchanges in the fee calculator. MEXC's standard futures taker rate is now 0.04%, up from 0.02%. Added a note that MEXC advertises 0% on all spot pairs while its standard schedule lists 0.05% for takers.</li>
+    <li>New guide: <a href="/guides/exchange-fees-compared/">Crypto exchange fees compared</a>, with the cost of a $1,000 round trip, a year of monthly buys and a 10× futures trade on each exchange.</li>
+    <li>Added this page.</li>
+    <li>Stopped search engines from crawling internal price-feed paths and the email-protection link, which were showing up as broken pages.</li>
+  </ul>
+
+  <h2>November 2026</h2>
+  <p><strong>28 November</strong></p>
+  <ul>
+    <li>Added charts to the guides on loss recovery, leverage, risk and reward, APR and APY, risk of ruin, funding rates and Bitcoin's supply. Added the author's name to every guide, and an updated date to the guides that changed.</li>
+    <li>Removed 160 automatically generated coin-to-currency pages that repeated the same text. Their old addresses now lead to the single <a href="/converter/">converter</a>, which covers every pair.</li>
+  </ul>
+  <p><strong>22 November</strong></p>
+  <ul>
+    <li>New calculators: <a href="/market-cap-calculator/">market cap</a> and <a href="/loss-recovery-calculator/">loss recovery</a>.</li>
+    <li>Eight new guides, from percentage gain and ROI to risk of ruin and Bitcoin's supply schedule.</li>
+    <li>Fixed the loss recovery result so a recovery time that runs to years reads as time, not as a plain number.</li>
+    <li>Added security headers to every page.</li>
+  </ul>
+  <p><strong>18 November</strong></p>
+  <ul>
+    <li>Eight new guides, including how to set a stop loss, taking profit in stages, spot vs futures, and slippage and spread.</li>
+    <li>New logo, app icons and share image.</li>
+  </ul>
+  <p><strong>16–17 November</strong></p>
+  <ul>
+    <li>The site moved to coinabacus.com under its new name. Every visitor now starts in US dollars and can switch to any of 40 currencies.</li>
+    <li>Smoother motion and a new coin and currency picker that works the same way on phones and computers.</li>
+  </ul>
+  <p><strong>13–14 November</strong></p>
+  <ul>
+    <li>First release: profit and loss, position size, exchange fees, DCA backtest and converter, followed by liquidation, average cost and staking calculators and a portfolio tracker.</li>
+    <li>Live prices with a backup feed, so the calculators keep working if one source is down.</li>
+    <li>The first twelve guides.</li>
+  </ul>
+</article>
+<aside class="aside reveal"><h2>Other calculators</h2><ul class="linklist"><li><a href="/profit-calculator/"><strong>Profit / loss</strong><span>What a trade makes or loses once fees are taken out</span></a></li><li><a href="/position-size-calculator/"><strong>Position size</strong><span>How much to buy for the risk and stop-loss you set</span></a></li><li><a href="/liquidation-calculator/"><strong>Liquidation price</strong><span>Where a leveraged position gets closed by the exchange</span></a></li><li><a href="/average-cost-calculator/"><strong>Average cost</strong><span>Your average entry across several buys, and how to lower it</span></a></li><li><a href="/fee-calculator/"><strong>Exchange fees</strong><span>What the same order costs on ten exchanges</span></a></li><li><a href="/dca-calculator/"><strong>DCA backtest</strong><span>What regular buys over the past five years are worth today</span></a></li><li><a href="/staking-calculator/"><strong>Staking rewards</strong><span>What staking adds up to with compounding</span></a></li><li><a href="/market-cap-calculator/"><strong>Market cap</strong><span>The price a coin reaches at any market cap</span></a></li><li><a href="/loss-recovery-calculator/"><strong>Loss recovery</strong><span>The gain needed to get back to even after a loss</span></a></li><li><a href="/converter/"><strong>Converter</strong><span>Live rates between 20 coins and 40 currencies</span></a></li><li><a href="/portfolio/"><strong>Portfolio tracker</strong><span>Your holdings valued at live prices, saved in your browser</span></a></li></ul></aside>
+</div>
+</main>
+<footer><div class="foot">
+<div><a class="logo" href="/"><svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><rect class='mk-bg' width='64' height='64' rx='15' fill='#15211C'/><path d='M44.5 21.5a16 16 0 1 0 0 21' stroke='#F1F3EE' stroke-width='6' stroke-linecap='round' fill='none'/><circle class='mk-bead' cx='46' cy='32' r='6' fill='#FFE04A'/></svg>CoinAbacus</a><p>Free calculators for crypto traders. Everything runs in your browser and nothing you type is sent anywhere. For information only, not financial advice.</p><p>Price data from <a href="https://www.coingecko.com" rel="noopener">CoinGecko</a>.</p></div>
+<div><h2>Calculators</h2><ul><li><a href="/profit-calculator/">Profit / loss</a></li><li><a href="/position-size-calculator/">Position size</a></li><li><a href="/liquidation-calculator/">Liquidation price</a></li><li><a href="/average-cost-calculator/">Average cost</a></li><li><a href="/fee-calculator/">Exchange fees</a></li><li><a href="/dca-calculator/">DCA backtest</a></li><li><a href="/staking-calculator/">Staking rewards</a></li><li><a href="/market-cap-calculator/">Market cap</a></li><li><a href="/loss-recovery-calculator/">Loss recovery</a></li><li><a href="/converter/">Converter</a></li><li><a href="/portfolio/">Portfolio tracker</a></li></ul></div>
+<div><h2>Site</h2><ul><li><a href="/guides/">Guides</a></li><li><a href="/about">About</a></li><li><a href="/updates">Updates</a></li><li><a href="/contact">Contact</a></li><li><a href="/privacy">Privacy</a></li><li><a href="/terms">Terms</a></li></ul></div>
+</div></footer>
+<script src="/js/app.js?v=23"></script>
+</body>
+</html>

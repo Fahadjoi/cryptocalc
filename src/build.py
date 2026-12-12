@@ -201,7 +201,7 @@ def render(raw):
 <footer><div class="foot">
 <div><a class="logo" href="/">{MARK_SVG}{BRAND}</a><p>Free calculators for crypto traders. Everything runs in your browser and nothing you type is sent anywhere. For information only, not financial advice.</p><p>Price data from <a href="https://www.coingecko.com" rel="noopener">CoinGecko</a>.</p></div>
 <div><h2>Calculators</h2><ul>{''.join(f'<li><a href="{p}">{name}</a></li>' for p, _, name, _ in TOOLS)}</ul></div>
-<div><h2>Site</h2><ul><li><a href="/guides/">Guides</a></li><li><a href="/about">About</a></li><li><a href="/contact">Contact</a></li><li><a href="/privacy">Privacy</a></li><li><a href="/terms">Terms</a></li></ul></div>
+<div><h2>Site</h2><ul><li><a href="/guides/">Guides</a></li><li><a href="/about">About</a></li><li><a href="/updates">Updates</a></li><li><a href="/contact">Contact</a></li><li><a href="/privacy">Privacy</a></li><li><a href="/terms">Terms</a></li></ul></div>
 </div></footer>
 <script src="/js/app.js?v=23"></script>
 '''
@@ -251,7 +251,7 @@ for cid, sym, name in []:
         paths.append(render(hdr + body))
 urls = ''.join(f'<url><loc>{SITE}{p}</loc></url>\n' for p, m in paths if not m.get('noindex'))
 (OUT / 'sitemap.xml').write_text(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{urls}</urlset>\n')
-(OUT / 'robots.txt').write_text(f'User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n')
+(OUT / 'robots.txt').write_text(f'User-agent: *\nAllow: /\n# Internal paths, not pages: Cloudflare email protection and price-feed paths that crawlers pick up from the scripts\nDisallow: /cdn-cgi/\nDisallow: /klines\nDisallow: /market_chart\nDisallow: /coins/\n\nSitemap: {SITE}/sitemap.xml\n')
 # Icons, web app manifest and ads.txt
 svg = f"<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none'>{MARK}</svg>"
 (OUT / 'favicon.svg').write_text(svg)

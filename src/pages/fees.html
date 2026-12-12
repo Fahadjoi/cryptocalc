@@ -38,7 +38,7 @@ kind: tool
   </section>
 
   <section class="card strong result rise" style="--d:2" aria-live="polite">
-    <div class="card-head"><h2>Cost on each exchange</h2><span class="meta">Rates checked 13 Nov 2026</span></div>
+    <div class="card-head"><h2>Cost on each exchange</h2><span class="meta">Rates checked 12 Dec 2026</span></div>
     <div class="card-body">
       <p class="empty" id="empty" hidden>Enter an order size above zero.</p>
       <div id="out">
@@ -114,9 +114,9 @@ A: Switch the market to Futures to see perpetual futures rates. They are commonl
 @script
 (function () {
   var $ = CC.$, f = CC.fmt;
-  // [name, maker %, taker %, note]  Base-tier rates, checked 13 Nov 2026
+  // [name, maker %, taker %, note]  Base-tier rates, checked 12 Dec 2026
   var SPOT = [
-    ['MEXC', 0, 0.05, 'Can differ by country'],
+    ['MEXC', 0, 0.05, 'Advertises 0% on all spot pairs. Can differ by country'],
     ['OKX', 0.08, 0.10, ''],
     ['Binance', 0.10, 0.10, '25% off when paid in BNB'],
     ['Bybit', 0.10, 0.10, ''],
@@ -128,7 +128,7 @@ A: Switch the market to Futures to see perpetual futures rates. They are commonl
     ['Kraken Pro', 0.40, 0.80, '0.30% / 0.60% after $2,500 of volume']
   ];
   var FUT = [
-    ['MEXC', 0, 0.02, 'Can differ by country'],
+    ['MEXC', 0, 0.04, '0% on promotional pairs. Can differ by country'],
     ['Binance', 0.02, 0.05, ''],
     ['OKX', 0.02, 0.05, ''],
     ['Gate', 0.02, 0.05, ''],
